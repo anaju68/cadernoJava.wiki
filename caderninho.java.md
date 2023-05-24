@@ -7,6 +7,6 @@ public class Ola {
     }
 }
 
-# variáveis java
+# 2-variáveis java
 
 [https://replit.com/@AnaTickl/ola#Main.java](main.java)
