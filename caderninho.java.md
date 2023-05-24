@@ -9,4 +9,4 @@ public class Ola {
 
 # 2-variáveis java
 
-[https://replit.com/@AnaTickl/ola#Main.java](main.java)
+[https://replit.com/@AnaTickl/ola#Main.java](java)
