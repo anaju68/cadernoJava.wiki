@@ -7,7 +7,7 @@
 
         `system.out.print("Olá mundo");`
 
-    `}`
+    }
 
 `}`
 
