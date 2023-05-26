@@ -1,4 +1,4 @@
-#####  CADERNO JAVA 
+# CADERNO JAVA 
 
  # 1-java-Olá mundo 
 public class Ola {
@@ -7,14 +7,14 @@ public class Ola {
     }
 }
 
-# 2-variáveis java
+## # 2-variáveis java
 
 [https://replit.com/@AnaTickl/ola#Main.java](java)
 
-# 3-joguinho mit BallBouce
- 
+## # 3-joguinho mit BallBouce
+##  
 https://ai2.appinventor.mit.edu/?locale=en#4603610502397952
 
-# 4-kotlin
+## # 4-kotlin
 
 https://github.com/anaju68/cadernoJava/blob/main/main.kt
