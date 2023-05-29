@@ -25,3 +25,7 @@ https://github.com/anaju68/cadernoJava/blob/main/main.kt
 
 ## # 5-Operadores matemáticos Kotlin
 https://github.com/anaju68/cadernoJava/blob/main/optmatematicos
+
+## # 6-Condição if else Kotlin
+
+
