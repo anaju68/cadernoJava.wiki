@@ -24,3 +24,4 @@ https://ai2.appinventor.mit.edu/?locale=en#4603610502397952
 https://github.com/anaju68/cadernoJava/blob/main/main.kt
 
 ## # 5-Operadores matemáticos Kotlin
+https://github.com/anaju68/cadernoJava/blob/main/optmatematicos
