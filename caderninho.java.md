@@ -31,6 +31,7 @@ https://github.com/anaju68/cadernoJava/blob/main/optmatematicos
 https://github.com/anaju68/cadernoJava/blob/main/3condicao
 
 ## # 7-Classes em java
+https://github.com/anaju68/cadernoJava/blob/main/classes%20em%20java
 
 ## # 8- Classes em kotlin
   
