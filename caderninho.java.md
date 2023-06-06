@@ -11,11 +11,11 @@
 
 `}`
 
-## # 2-variáveis java
+##  2-variáveis java
 
 [https://replit.com/@AnaTickl/ola#Main.java](java)
 
-## # 3-joguinho mit BallBouce
+##  3-joguinho mit BallBouce
 ##  
 https://ai2.appinventor.mit.edu/?locale=en#4603610502397952
 
