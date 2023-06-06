@@ -43,6 +43,7 @@ https://github.com/anaju68/cadernoJava/blob/main/m%C3%A9todos%20java
 https://github.com/anaju68/cadernoJava/blob/main/variaveisbooleana.kt
 
 
-## 11- 
+## 11- funções kotlin 
+https://github.com/anaju68/cadernoJava/blob/main/funcoeskotlin.kt
   
 
