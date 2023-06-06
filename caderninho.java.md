@@ -35,5 +35,8 @@ https://github.com/anaju68/cadernoJava/blob/main/classes%20em%20java
 
 ## # 8- Classes em kotlin
 https://github.com/anaju68/cadernoJava/blob/main/classes%20em%20kotlin
+
+## # 9- Métodos java
+https://github.com/anaju68/cadernoJava/blob/main/m%C3%A9todos%20java
   
 
