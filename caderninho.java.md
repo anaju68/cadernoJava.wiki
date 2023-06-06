@@ -39,7 +39,7 @@ https://github.com/anaju68/cadernoJava/blob/main/classes%20em%20kotlin
 ## # 9- Métodos java
 https://github.com/anaju68/cadernoJava/blob/main/m%C3%A9todos%20java
 
-## # 10- Variaveis Boolean
+## # 10- Variaveis Boolean Kotlin
 https://github.com/anaju68/cadernoJava/blob/main/variaveisbooleana.kt
   
 
