@@ -1,6 +1,6 @@
 # CADERNO JAVA 
 
-##  # 1-java-Olá mundo 
+##   1-java-Olá mundo 
 `public class Ola {`
 
     `public static void main(string[]args){`
@@ -19,27 +19,27 @@
 ##  
 https://ai2.appinventor.mit.edu/?locale=en#4603610502397952
 
-## # 4-kotlin
+##  4-kotlin
 
 https://github.com/anaju68/cadernoJava/blob/main/main.kt
 
-## # 5-Operadores matemáticos Kotlin
+##  5-Operadores matemáticos Kotlin
 https://github.com/anaju68/cadernoJava/blob/main/optmatematicos
 
-## # 6-Condição if else Kotlin
+##  6-Condição if else Kotlin
 
 https://github.com/anaju68/cadernoJava/blob/main/3condicao
 
-## # 7-Classes em java
+##  7-Classes em java
 https://github.com/anaju68/cadernoJava/blob/main/classes%20em%20java
 
-## # 8- Classes em kotlin
+##  8- Classes em kotlin
 https://github.com/anaju68/cadernoJava/blob/main/classes%20em%20kotlin
 
-## # 9- Métodos java
+##  9- Métodos java
 https://github.com/anaju68/cadernoJava/blob/main/m%C3%A9todos%20java
 
-## # 10- Variaveis Boolean Kotlin
+##  10- Variaveis Boolean Kotlin
 https://github.com/anaju68/cadernoJava/blob/main/variaveisbooleana.kt
   
 
