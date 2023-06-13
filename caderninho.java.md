@@ -48,5 +48,8 @@ https://github.com/anaju68/cadernoJava/blob/main/funcoeskotlin.kt
 
 ## 12- funções kotlin (passando parâmetros e retornando)
 https://github.com/anaju68/cadernoJava/blob/main/funcoes3.kt
+
+## 11- aulas em kotlin 2
+https://github.com/anaju68/cadernoJava/blob/main/classesk2.kt%20em%20kotlib
   
 
