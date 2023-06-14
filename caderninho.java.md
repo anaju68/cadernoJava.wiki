@@ -54,5 +54,8 @@ https://github.com/anaju68/cadernoJava/blob/main/classesk2.kt%20em%20kotlib
 
 ## 13- app mit calculadora 
 https://github.com/anaju68/cadernoJava/blob/main/calculadora.apk
+
+## input kotlin
+https://github.com/anaju68/cadernoJava/blob/main/inputk
   
 
