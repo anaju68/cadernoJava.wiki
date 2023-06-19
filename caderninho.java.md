@@ -58,7 +58,7 @@ https://github.com/anaju68/cadernoJava/blob/main/calculadora.apk
 ## 15 -input kotlin
 https://github.com/anaju68/cadernoJava/blob/main/inputk
 
-## 16 - Equações de segundo grau 
+## 16 - Equações de segundo grau kotlin 
 https://github.com/anaju68/cadernoJava/blob/main/equa%C3%A7%C3%A3osegundograu.kt
   
 
