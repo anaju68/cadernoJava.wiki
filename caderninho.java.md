@@ -49,13 +49,16 @@ https://github.com/anaju68/cadernoJava/blob/main/funcoeskotlin.kt
 ## 12- funções kotlin (passando parâmetros e retornando)
 https://github.com/anaju68/cadernoJava/blob/main/funcoes3.kt
 
-## 12- aulas em kotlin 2
+## 13- aulas em kotlin 2
 https://github.com/anaju68/cadernoJava/blob/main/classesk2.kt%20em%20kotlib
 
-## 13- app mit calculadora 
+## 14- app mit calculadora 
 https://github.com/anaju68/cadernoJava/blob/main/calculadora.apk
 
-## input kotlin
+## 15 -input kotlin
 https://github.com/anaju68/cadernoJava/blob/main/inputk
+
+## 16 - Equações de segundo grau 
+https://github.com/anaju68/cadernoJava/blob/main/equa%C3%A7%C3%A3osegundograu.kt
   
 
